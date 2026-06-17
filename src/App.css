@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #eef4f8;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #0f172a;
+  margin-bottom: 25px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.doctor-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.doctor-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.3s ease;
+  border-left: 6px solid #3b82f6;
+}
+
+.doctor-card:hover {
+  transform: translateY(-8px);
+}
+
+.doctor-card h3 {
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+.doctor-card p {
+  margin: 8px 0;
+  color: #475569;
+}
+
+.available {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.unavailable {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.doctor-avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+  }
+}
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
